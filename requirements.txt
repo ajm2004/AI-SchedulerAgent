@@ -1,0 +1,35 @@
+# Core dependencies
+python-telegram-bot==20.7
+fastapi==0.115.0
+uvicorn==0.30.0
+google-auth==2.23.4
+google-auth-oauthlib==1.1.0
+google-api-python-client==2.108.0
+google-generativeai==0.3.2
+redis==5.0.1
+sqlalchemy==2.0.23
+alembic==1.12.1
+python-multipart==0.0.6
+pydantic==2.10.0
+pydantic-settings==2.6.0
+
+# Natural Language Processing
+spacy==3.7.2
+dateparser==1.2.0
+python-dateutil==2.8.2
+pytz==2023.3
+langchain==0.0.350
+langchain-google-genai==0.0.6
+
+# Utilities
+python-dotenv==1.0.0
+cryptography==41.0.7
+aiofiles==23.2.1
+httpx==0.25.2
+
+# Database
+psycopg2-binary==2.9.9
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
